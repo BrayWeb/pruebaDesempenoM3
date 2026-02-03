@@ -1,0 +1,99 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "nombre": "Bray",
+      "email": "bray@gmail.com",
+      "password": "1234",
+      "rol": "admin"
+    },
+    {
+      "id": "2",
+      "nombre": "Brayder",
+      "email": "b@gmail.com",
+      "password": "1234",
+      "rol": "user"
+    },
+    {
+      "id": "3",
+      "nombre": "Mango",
+      "email": "mango@gmail.com",
+      "password": "1234",
+      "rol": "user"
+    },
+    {
+      "id": "dfc6",
+      "nombre": "jhon",
+      "email": "jhon@gmail.com",
+      "password": "1234",
+      "rol": "user"
+    }
+  ],
+  "tareas": [
+    {
+      "id": 1,
+      "userId": 3,
+      "titulo": "Aprender JavaScript",
+      "descripcion": "Completar el tutorial de CRUD con JSON Server",
+      "prioridad": "alta",
+      "completada": false,
+      "fecha": "2026-02-05"
+    },
+    {
+      "id": 2,
+      "titulo": "Hacer ejercicio",
+      "descripcion": "Ir al gimnasio por 1 hora",
+      "prioridad": "media",
+      "completada": false,
+      "fecha": "2026-02-03"
+    },
+    {
+      "id": 3,
+      "titulo": "Leer documentación",
+      "descripcion": "Estudiar Bootstrap y Fetch API",
+      "prioridad": "baja",
+      "completada": true,
+      "fecha": "2026-02-01"
+    },
+    {
+      "id": "14ee",
+      "titulo": "Aprender HTML&CSS",
+      "descripcion": "Aprender en su totalidad",
+      "prioridad": "alta",
+      "fecha": "2026-02-27",
+      "completada": false
+    },
+    {
+      "id": "a7e5",
+      "titulo": "Dollar city",
+      "descripcion": "comprar mekato",
+      "prioridad": "alta",
+      "fecha": "2026-02-03",
+      "completada": false
+    },
+    {
+      "id": "83e6",
+      "titulo": "Partido",
+      "descripcion": "Ir al partido con la familia",
+      "prioridad": "alta",
+      "fecha": "2026-02-03",
+      "completada": false
+    },
+    {
+      "id": "50d9",
+      "titulo": "Ir al doctor",
+      "descripcion": "Cita prioritaria",
+      "prioridad": "alta",
+      "fecha": "2026-02-18",
+      "completada": false
+    },
+    {
+      "id": "c911",
+      "titulo": "Matematicas",
+      "descripcion": "estudiar fracciones",
+      "prioridad": "alta",
+      "fecha": "2026-02-03",
+      "completada": false
+    }
+  ]
+}
